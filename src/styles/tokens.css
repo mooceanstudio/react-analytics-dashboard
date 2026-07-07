@@ -1,0 +1,149 @@
+/*
+ * Design tokens
+ * -------------
+ * A single source of truth for color, spacing, radius, typography and
+ * elevation. Components reference these custom properties by role only, so the
+ * light/dark palettes swap in one place. Color values are drawn from a
+ * CVD-validated categorical palette (see README, "Design system").
+ */
+
+:root {
+  /* Spacing scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas,
+    monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --sidebar-width-collapsed: 0px;
+  --topbar-height: 64px;
+  --content-max: 1360px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 120ms;
+  --dur-med: 220ms;
+
+  /* Categorical series palette (shared across themes; each has a dark step) */
+  --series-1: #2a78d6;
+  --series-2: #1baf7a;
+  --series-3: #eda100;
+  --series-4: #008300;
+  --series-5: #4a3aa7;
+  --series-6: #e34948;
+  --series-7: #e87ba4;
+  --series-8: #eb6834;
+}
+
+/* ---- Light theme ---- */
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --plane: #f4f5f3;
+  --surface-1: #ffffff;
+  --surface-2: #fafaf8;
+  --surface-hover: #f1f1ee;
+  --surface-sunken: #f0f0ed;
+
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #898781;
+  --text-inverse: #ffffff;
+
+  --border: rgba(11, 11, 11, 0.1);
+  --border-strong: rgba(11, 11, 11, 0.16);
+  --gridline: #e1e0d9;
+
+  --accent: #2a78d6;
+  --accent-hover: #256abf;
+  --accent-soft: rgba(42, 120, 214, 0.1);
+
+  --good: #0ca30c;
+  --good-text: #006300;
+  --warning: #b7791f;
+  --critical: #d03b3b;
+  --critical-text: #b42323;
+
+  --shadow-sm: 0 1px 2px rgba(11, 11, 11, 0.06),
+    0 1px 3px rgba(11, 11, 11, 0.04);
+  --shadow-md: 0 2px 4px rgba(11, 11, 11, 0.05),
+    0 8px 24px rgba(11, 11, 11, 0.08);
+  --shadow-lg: 0 12px 40px rgba(11, 11, 11, 0.14);
+}
+
+/* ---- Dark theme ---- */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --plane: #0d0d0d;
+  --surface-1: #1a1a19;
+  --surface-2: #212120;
+  --surface-hover: #262625;
+  --surface-sunken: #151514;
+
+  --text-primary: #ffffff;
+  --text-secondary: #c3c2b7;
+  --text-muted: #898781;
+  --text-inverse: #0b0b0b;
+
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --gridline: #2c2c2a;
+
+  --accent: #3987e5;
+  --accent-hover: #5598e7;
+  --accent-soft: rgba(57, 135, 229, 0.16);
+
+  --good: #0ca30c;
+  --good-text: #2bd42b;
+  --warning: #fab219;
+  --critical: #e66767;
+  --critical-text: #f08a8a;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.4),
+    0 10px 30px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 14px 48px rgba(0, 0, 0, 0.6);
+
+  /* Dark-tuned series steps */
+  --series-1: #3987e5;
+  --series-2: #199e70;
+  --series-3: #c98500;
+  --series-4: #008300;
+  --series-5: #9085e9;
+  --series-6: #e66767;
+  --series-7: #d55181;
+  --series-8: #d95926;
+}

@@ -1,0 +1,14 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.02em;
+  color: var(--avatar-color);
+  background: color-mix(in srgb, var(--avatar-color) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--avatar-color) 26%, transparent);
+  user-select: none;
+}

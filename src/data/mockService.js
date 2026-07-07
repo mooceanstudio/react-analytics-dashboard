@@ -5,7 +5,7 @@
  * and simulates network latency, so swapping in `fetch()` later is a one-line
  * change per method — the component layer never assumes the data is local.
  *
- * The dataset is generated deterministically from a fixed seed, so charts and
+ * The dataset is built deterministically from a fixed seed, so charts and
  * tables look identical on every reload and every machine (handy for demos,
  * screenshots and snapshot tests).
  *

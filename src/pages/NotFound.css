@@ -1,0 +1,24 @@
+.not-found {
+  align-items: center;
+  text-align: center;
+  padding: var(--space-16) var(--space-4);
+  gap: var(--space-3);
+}
+.not-found__code {
+  font-size: 4rem;
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.04em;
+  color: var(--accent);
+  line-height: 1;
+}
+.not-found__title {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+}
+.not-found__body {
+  color: var(--text-muted);
+  max-width: 34ch;
+}
+.not-found .btn {
+  margin-top: var(--space-4);
+}
